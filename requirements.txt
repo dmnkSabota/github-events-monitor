@@ -1,0 +1,13 @@
+# Web framework and server
+fastapi==0.109.1
+uvicorn[standard]==0.24.0
+
+# HTTP client for GitHub API
+httpx==0.25.2
+
+# Data validation and serialization
+pydantic==2.5.0
+
+# Testing framework
+pytest==7.4.3
+pytest-asyncio==0.21.1
